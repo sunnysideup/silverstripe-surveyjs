@@ -1,6 +1,6 @@
 <?php
 
-namespace Sunnysideup/Surveyjs;
+namespace Sunnysideup\Surveyjs;
 
 class ExampleClass
 {
